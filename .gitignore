@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Models and results (specified in README as generated)
+models/
+results/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
